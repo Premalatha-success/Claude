@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# App data (regenerated at runtime, don't commit user documents/index)
+data/uploads/*
+!data/uploads/.gitkeep
+vectorstore/*
+!vectorstore/.gitkeep
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
